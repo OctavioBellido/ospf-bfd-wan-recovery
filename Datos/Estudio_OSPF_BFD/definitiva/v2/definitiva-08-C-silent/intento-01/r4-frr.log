@@ -1,0 +1,32 @@
+2026-12-13T04:10:37.217727447Z 2026/12/13 04:10:37 WATCHFRR: [NFX3B-68SEX] FD Limit set: 1048576 is too large.  Is this intentional?  Consider using --limit-fds. Limiting size to 100000
+2026-12-13T04:10:37.290731976Z 2026/12/13 04:10:37 WATCHFRR: [T83RR-8SM5G] watchfrr 10.7.1_git starting: vty@0
+2026-12-13T04:10:37.291336933Z 2026/12/13 04:10:37 WATCHFRR: [ZCJ3S-SPH5S] mgmtd state -> down : initial connection attempt failed
+2026-12-13T04:10:37.291544374Z 2026/12/13 04:10:37 WATCHFRR: [ZCJ3S-SPH5S] zebra state -> down : initial connection attempt failed
+2026-12-13T04:10:37.291554169Z 2026/12/13 04:10:37 WATCHFRR: [ZCJ3S-SPH5S] bfdd state -> down : initial connection attempt failed
+2026-12-13T04:10:37.291831120Z 2026/12/13 04:10:37 WATCHFRR: [ZCJ3S-SPH5S] ospfd state -> down : initial connection attempt failed
+2026-12-13T04:10:37.291848476Z 2026/12/13 04:10:37 WATCHFRR: [ZCJ3S-SPH5S] staticd state -> down : initial connection attempt failed
+2026-12-13T04:10:37.291856089Z 2026/12/13 04:10:37 WATCHFRR: [YFT0P-5Q5YX] Forked background command [pid 12]: /usr/lib/frr/watchfrr.sh restart all
+2026-12-13T04:10:37.944844487Z 2026/12/13 04:10:37 ZEBRA: [SAPXX-HP5B5][EC 4043309108] Extended Error: failed to retrieve link settings
+2026-12-13T04:10:37.944887434Z 2026/12/13 04:10:37 ZEBRA: [WVJCK-PPMGD][EC 4043309093] generic-netlink-cmd (NS 0) error: Not supported, type=RTM_NEWADDR(20), seq=3, pid=23
+2026-12-13T04:10:38.052145845Z 2026/12/13 04:10:38 ZEBRA: [QBKSZ-0KHCW][EC 4043309138] Disabling MPLS support (no kernel support)
+2026-12-13T04:10:38.367838739Z [38|mgmtd] sending configuration
+2026-12-13T04:10:38.367881375Z % Can't enter config; running datastore locked by another session
+2026-12-13T04:10:38.367891863Z [39|zebra] sending configuration
+2026-12-13T04:10:38.369629493Z [42|ospfd] sending configuration
+2026-12-13T04:10:38.373369614Z [39|zebra] done
+2026-12-13T04:10:38.382841704Z [54|staticd] sending configuration
+2026-12-13T04:10:38.384512049Z [55|bfdd] sending configuration
+2026-12-13T04:10:38.392655610Z Waiting for children to finish applying config...
+2026-12-13T04:10:38.393998035Z [59|watchfrr] sending configuration
+2026-12-13T04:10:38.402693133Z 2026/12/13 04:10:38 WATCHFRR: [VTVCM-Y2NW3] Configuration Read in Took: 00:00:00
+2026-12-13T04:10:38.403439383Z [54|staticd] done
+2026-12-13T04:10:38.407677099Z [59|watchfrr] done
+2026-12-13T04:10:38.407718690Z [55|bfdd] done
+2026-12-13T04:10:38.410988357Z [42|ospfd] done
+2026-12-13T04:10:38.495110367Z [38|mgmtd] done
+2026-12-13T04:10:38.506246369Z 2026/12/13 04:10:38 WATCHFRR: [QDG3Y-BY5TN] mgmtd state -> up : connect succeeded
+2026-12-13T04:10:38.506300135Z 2026/12/13 04:10:38 WATCHFRR: [QDG3Y-BY5TN] zebra state -> up : connect succeeded
+2026-12-13T04:10:38.506312206Z 2026/12/13 04:10:38 WATCHFRR: [QDG3Y-BY5TN] bfdd state -> up : connect succeeded
+2026-12-13T04:10:38.506327235Z 2026/12/13 04:10:38 WATCHFRR: [QDG3Y-BY5TN] ospfd state -> up : connect succeeded
+2026-12-13T04:10:38.507005757Z 2026/12/13 04:10:38 WATCHFRR: [QDG3Y-BY5TN] staticd state -> up : connect succeeded
+2026-12-13T04:10:38.507033788Z 2026/12/13 04:10:38 WATCHFRR: [KWE5Q-QNGFC] all daemons up, doing startup-complete notify

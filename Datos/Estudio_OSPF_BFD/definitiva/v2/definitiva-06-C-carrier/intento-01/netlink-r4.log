@@ -1,0 +1,6 @@
+[2026-12-13T03:56:38.050609] 10.173.13.0/30 nhid 16 via 10.173.34.1 dev eth2 proto ospf metric 20 
+[2026-12-13T03:56:38.052051] 10.173.101.0/24 nhid 16 via 10.173.34.1 dev eth2 proto ospf metric 20 
+[2026-12-13T03:56:38.100987] Deleted 10.173.12.0/30 nhid 14 via 10.173.24.1 dev eth1 proto ospf metric 20 
+[2026-12-13T03:56:44.931825] 10.173.12.0/30 nhid 14 via 10.173.24.1 dev eth1 proto ospf metric 20 
+[2026-12-13T03:56:46.939427] 10.173.13.0/30 nhid 14 via 10.173.24.1 dev eth1 proto ospf metric 20 
+[2026-12-13T03:56:46.940054] 10.173.101.0/24 nhid 14 via 10.173.24.1 dev eth1 proto ospf metric 20 

@@ -1,0 +1,362 @@
+[
+  {
+    "slot": "definitiva-01-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-01-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-01-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-01-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-01-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-01-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-02-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-03-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-04-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-05-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-06-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-07-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-08-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-09-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-A-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-B-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-C-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-B-carrier",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-C-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  },
+  {
+    "slot": "definitiva-10-A-silent",
+    "attempt": "intento-01",
+    "status": "complete",
+    "alternate": true
+  }
+]

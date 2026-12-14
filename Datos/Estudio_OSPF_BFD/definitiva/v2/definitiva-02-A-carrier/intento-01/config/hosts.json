@@ -1,0 +1,12 @@
+{
+  "ha": {
+    "interface": "eth1",
+    "address": "10.173.101.2/24",
+    "gateway": "10.173.101.1"
+  },
+  "hb": {
+    "interface": "eth1",
+    "address": "10.173.104.2/24",
+    "gateway": "10.173.104.1"
+  }
+}

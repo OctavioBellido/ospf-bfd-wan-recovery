@@ -1,0 +1,11 @@
+03:39:58 INFO Parsing & checking topology file=diamante.clab.yml
+03:39:59 INFO Parsing & checking topology file=diamante.clab.yml
+03:39:59 INFO Destroying lab name=ob511755e57dfc43
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-hb
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-ha
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-r1
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-r2
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-r3
+03:39:59 INFO Removed container name=clab-ob511755e57dfc43-r4
+03:39:59 INFO Removing host entries path=/etc/hosts
+03:39:59 INFO Removing SSH config path=/etc/ssh/ssh_config.d/clab-ob511755e57dfc43.conf

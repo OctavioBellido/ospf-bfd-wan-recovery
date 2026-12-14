@@ -1,0 +1,17 @@
+{
+  "A": {
+    "hello": 10,
+    "dead": 40,
+    "bfd": false
+  },
+  "B": {
+    "hello": 2,
+    "dead": 8,
+    "bfd": false
+  },
+  "C": {
+    "hello": 2,
+    "dead": 8,
+    "bfd": true
+  }
+}

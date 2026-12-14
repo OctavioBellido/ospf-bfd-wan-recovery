@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Para citar los datos y el código, indique la revisión de Git consultada."
+title: "Recuperación de una WAN con OSPF y BFD"
+type: dataset
+authors:
+  - name: "Equipo del proyecto OSPF y BFD de Internetworking II"
+keywords:
+  - OSPF
+  - BFD
+  - FRRouting
+  - Containerlab
+  - WAN

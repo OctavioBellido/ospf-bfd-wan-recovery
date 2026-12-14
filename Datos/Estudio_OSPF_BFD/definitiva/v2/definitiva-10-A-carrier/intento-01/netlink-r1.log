@@ -1,0 +1,16 @@
+[2026-12-13T04:18:25.125578] Deleted fe80::/64 dev eth1 proto kernel metric 256 pref medium
+[2026-12-13T04:18:25.126884] Deleted local fe80::a8c1:abff:fedb:e5a4 dev eth1 table local proto kernel metric 0 pref medium
+[2026-12-13T04:18:25.127892] Deleted multicast ff00::/8 dev eth1 table local proto kernel metric 256 pref medium
+[2026-12-13T04:18:25.136934] 10.173.12.0/30 nhid 17 via 10.173.13.2 dev eth2 proto ospf metric 20 
+[2026-12-13T04:18:25.137993] 10.173.24.0/30 nhid 17 via 10.173.13.2 dev eth2 proto ospf metric 20 
+[2026-12-13T04:18:25.138856] 10.173.34.0/30 nhid 17 via 10.173.13.2 dev eth2 proto ospf metric 20 
+[2026-12-13T04:18:25.139475] 10.173.104.0/24 nhid 17 via 10.173.13.2 dev eth2 proto ospf metric 20 
+[2026-12-13T04:18:25.192682] Deleted 10.173.12.0/30 nhid 17 via 10.173.13.2 dev eth2 proto ospf metric 20 
+[2026-12-13T04:18:32.121827] broadcast 10.173.12.3 dev eth1 table local proto kernel scope link src 10.173.12.1 
+[2026-12-13T04:18:32.124680] 10.173.12.0/30 dev eth1 proto kernel scope link src 10.173.12.1 
+[2026-12-13T04:18:32.125765] multicast ff00::/8 dev eth1 table local proto kernel metric 256 pref medium
+[2026-12-13T04:18:32.128291] fe80::/64 dev eth1 proto kernel metric 256 pref medium
+[2026-12-13T04:18:33.416958] local fe80::a8c1:abff:fedb:e5a4 dev eth1 table local proto kernel metric 0 pref medium
+[2026-12-13T04:18:42.193998] 10.173.24.0/30 nhid 24 via 10.173.12.2 dev eth1 proto ospf metric 20 
+[2026-12-13T04:18:42.196775] 10.173.34.0/30 nhid 24 via 10.173.12.2 dev eth1 proto ospf metric 20 
+[2026-12-13T04:18:42.197295] 10.173.104.0/24 nhid 24 via 10.173.12.2 dev eth1 proto ospf metric 20 

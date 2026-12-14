@@ -1,0 +1,482 @@
+[
+  {
+    "block": 1,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 5.15811530796684,
+    "slot_id": "definitiva-01-A-carrier"
+  },
+  {
+    "block": 1,
+    "order": 2,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 4.147960795011649,
+    "slot_id": "definitiva-01-C-carrier"
+  },
+  {
+    "block": 1,
+    "order": 3,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 3.843110000906776,
+    "slot_id": "definitiva-01-B-carrier"
+  },
+  {
+    "block": 1,
+    "order": 4,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 5.218580691275934,
+    "slot_id": "definitiva-01-C-silent"
+  },
+  {
+    "block": 1,
+    "order": 5,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 5.606793444831878,
+    "slot_id": "definitiva-01-B-silent"
+  },
+  {
+    "block": 1,
+    "order": 6,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 10.663110835084051,
+    "slot_id": "definitiva-01-A-silent"
+  },
+  {
+    "block": 2,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 7.631586525386393,
+    "slot_id": "definitiva-02-A-carrier"
+  },
+  {
+    "block": 2,
+    "order": 2,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 5.652269696852594,
+    "slot_id": "definitiva-02-C-silent"
+  },
+  {
+    "block": 2,
+    "order": 3,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 3.8208221505757933,
+    "slot_id": "definitiva-02-C-carrier"
+  },
+  {
+    "block": 2,
+    "order": 4,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 5.535148258452317,
+    "slot_id": "definitiva-02-B-carrier"
+  },
+  {
+    "block": 2,
+    "order": 5,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.018261159824487,
+    "slot_id": "definitiva-02-B-silent"
+  },
+  {
+    "block": 2,
+    "order": 6,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 11.728219422952339,
+    "slot_id": "definitiva-02-A-silent"
+  },
+  {
+    "block": 3,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 3.953953346113207,
+    "slot_id": "definitiva-03-A-carrier"
+  },
+  {
+    "block": 3,
+    "order": 2,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 4.6358048209166265,
+    "slot_id": "definitiva-03-C-carrier"
+  },
+  {
+    "block": 3,
+    "order": 3,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 4.143393549604479,
+    "slot_id": "definitiva-03-C-silent"
+  },
+  {
+    "block": 3,
+    "order": 4,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 13.37108275198802,
+    "slot_id": "definitiva-03-A-silent"
+  },
+  {
+    "block": 3,
+    "order": 5,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 5.06875269887246,
+    "slot_id": "definitiva-03-B-carrier"
+  },
+  {
+    "block": 3,
+    "order": 6,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.954377832547496,
+    "slot_id": "definitiva-03-B-silent"
+  },
+  {
+    "block": 4,
+    "order": 1,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 3.921975507887879,
+    "slot_id": "definitiva-04-C-carrier"
+  },
+  {
+    "block": 4,
+    "order": 2,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 12.157781554047098,
+    "slot_id": "definitiva-04-A-carrier"
+  },
+  {
+    "block": 4,
+    "order": 3,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 5.454900180476606,
+    "slot_id": "definitiva-04-B-carrier"
+  },
+  {
+    "block": 4,
+    "order": 4,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 4.887532428064522,
+    "slot_id": "definitiva-04-C-silent"
+  },
+  {
+    "block": 4,
+    "order": 5,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.555267524777432,
+    "slot_id": "definitiva-04-B-silent"
+  },
+  {
+    "block": 4,
+    "order": 6,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 3.8246537229476854,
+    "slot_id": "definitiva-04-A-silent"
+  },
+  {
+    "block": 5,
+    "order": 1,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.319392267748114,
+    "slot_id": "definitiva-05-B-silent"
+  },
+  {
+    "block": 5,
+    "order": 2,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 12.808309125603117,
+    "slot_id": "definitiva-05-A-carrier"
+  },
+  {
+    "block": 5,
+    "order": 3,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 5.402529834878558,
+    "slot_id": "definitiva-05-C-carrier"
+  },
+  {
+    "block": 5,
+    "order": 4,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 8.584762275837587,
+    "slot_id": "definitiva-05-A-silent"
+  },
+  {
+    "block": 5,
+    "order": 5,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 3.9072150964720214,
+    "slot_id": "definitiva-05-C-silent"
+  },
+  {
+    "block": 5,
+    "order": 6,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 4.134934796121625,
+    "slot_id": "definitiva-05-B-carrier"
+  },
+  {
+    "block": 6,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 11.274480482974784,
+    "slot_id": "definitiva-06-A-carrier"
+  },
+  {
+    "block": 6,
+    "order": 2,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 4.430759563260879,
+    "slot_id": "definitiva-06-C-carrier"
+  },
+  {
+    "block": 6,
+    "order": 3,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 4.833543548702865,
+    "slot_id": "definitiva-06-B-carrier"
+  },
+  {
+    "block": 6,
+    "order": 4,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 5.352645252427031,
+    "slot_id": "definitiva-06-C-silent"
+  },
+  {
+    "block": 6,
+    "order": 5,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.212694494189508,
+    "slot_id": "definitiva-06-B-silent"
+  },
+  {
+    "block": 6,
+    "order": 6,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 9.498644743492111,
+    "slot_id": "definitiva-06-A-silent"
+  },
+  {
+    "block": 7,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 9.771536129682355,
+    "slot_id": "definitiva-07-A-carrier"
+  },
+  {
+    "block": 7,
+    "order": 2,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 11.428046360897099,
+    "slot_id": "definitiva-07-A-silent"
+  },
+  {
+    "block": 7,
+    "order": 3,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 5.04729215769934,
+    "slot_id": "definitiva-07-C-carrier"
+  },
+  {
+    "block": 7,
+    "order": 4,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 4.640212922817597,
+    "slot_id": "definitiva-07-B-carrier"
+  },
+  {
+    "block": 7,
+    "order": 5,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 4.612942251918224,
+    "slot_id": "definitiva-07-C-silent"
+  },
+  {
+    "block": 7,
+    "order": 6,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 3.7127925580983283,
+    "slot_id": "definitiva-07-B-silent"
+  },
+  {
+    "block": 8,
+    "order": 1,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 3.9025453587902623,
+    "slot_id": "definitiva-08-B-carrier"
+  },
+  {
+    "block": 8,
+    "order": 2,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 4.893176643125442,
+    "slot_id": "definitiva-08-B-silent"
+  },
+  {
+    "block": 8,
+    "order": 3,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 5.609790272884991,
+    "slot_id": "definitiva-08-C-carrier"
+  },
+  {
+    "block": 8,
+    "order": 4,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 5.8268062977464465,
+    "slot_id": "definitiva-08-A-silent"
+  },
+  {
+    "block": 8,
+    "order": 5,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 4.493179347679438,
+    "slot_id": "definitiva-08-C-silent"
+  },
+  {
+    "block": 8,
+    "order": 6,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 7.834288528347366,
+    "slot_id": "definitiva-08-A-carrier"
+  },
+  {
+    "block": 9,
+    "order": 1,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 5.23310335814649,
+    "slot_id": "definitiva-09-B-silent"
+  },
+  {
+    "block": 9,
+    "order": 2,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 4.95939797318988,
+    "slot_id": "definitiva-09-C-silent"
+  },
+  {
+    "block": 9,
+    "order": 3,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 6.521068367809145,
+    "slot_id": "definitiva-09-A-carrier"
+  },
+  {
+    "block": 9,
+    "order": 4,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 5.2532287095103465,
+    "slot_id": "definitiva-09-C-carrier"
+  },
+  {
+    "block": 9,
+    "order": 5,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 5.038441336534724,
+    "slot_id": "definitiva-09-A-silent"
+  },
+  {
+    "block": 9,
+    "order": 6,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 5.212299951236718,
+    "slot_id": "definitiva-09-B-carrier"
+  },
+  {
+    "block": 10,
+    "order": 1,
+    "scenario": "A",
+    "failure": "carrier",
+    "dwell_s": 9.099775745716006,
+    "slot_id": "definitiva-10-A-carrier"
+  },
+  {
+    "block": 10,
+    "order": 2,
+    "scenario": "B",
+    "failure": "silent",
+    "dwell_s": 5.400589907747009,
+    "slot_id": "definitiva-10-B-silent"
+  },
+  {
+    "block": 10,
+    "order": 3,
+    "scenario": "C",
+    "failure": "carrier",
+    "dwell_s": 4.728391219143636,
+    "slot_id": "definitiva-10-C-carrier"
+  },
+  {
+    "block": 10,
+    "order": 4,
+    "scenario": "B",
+    "failure": "carrier",
+    "dwell_s": 4.497921871684557,
+    "slot_id": "definitiva-10-B-carrier"
+  },
+  {
+    "block": 10,
+    "order": 5,
+    "scenario": "C",
+    "failure": "silent",
+    "dwell_s": 3.717908360243449,
+    "slot_id": "definitiva-10-C-silent"
+  },
+  {
+    "block": 10,
+    "order": 6,
+    "scenario": "A",
+    "failure": "silent",
+    "dwell_s": 6.86142462222866,
+    "slot_id": "definitiva-10-A-silent"
+  }
+]

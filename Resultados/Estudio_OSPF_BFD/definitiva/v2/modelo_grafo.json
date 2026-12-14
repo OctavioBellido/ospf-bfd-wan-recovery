@@ -1,0 +1,68 @@
+[
+  {
+    "phase": "normal",
+    "src": "r1",
+    "dst": "r4",
+    "path": [
+      "r1",
+      "r2",
+      "r4"
+    ],
+    "ospf_prefix_cost": 21
+  },
+  {
+    "phase": "normal",
+    "src": "r4",
+    "dst": "r1",
+    "path": [
+      "r4",
+      "r2",
+      "r1"
+    ],
+    "ospf_prefix_cost": 21
+  },
+  {
+    "phase": "falla",
+    "src": "r1",
+    "dst": "r4",
+    "path": [
+      "r1",
+      "r3",
+      "r4"
+    ],
+    "ospf_prefix_cost": 51
+  },
+  {
+    "phase": "falla",
+    "src": "r4",
+    "dst": "r1",
+    "path": [
+      "r4",
+      "r3",
+      "r1"
+    ],
+    "ospf_prefix_cost": 51
+  },
+  {
+    "phase": "restaurado",
+    "src": "r1",
+    "dst": "r4",
+    "path": [
+      "r1",
+      "r2",
+      "r4"
+    ],
+    "ospf_prefix_cost": 21
+  },
+  {
+    "phase": "restaurado",
+    "src": "r4",
+    "dst": "r1",
+    "path": [
+      "r4",
+      "r2",
+      "r1"
+    ],
+    "ospf_prefix_cost": 21
+  }
+]

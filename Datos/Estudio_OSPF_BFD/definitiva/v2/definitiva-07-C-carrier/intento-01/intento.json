@@ -1,0 +1,26 @@
+{
+  "block": 7,
+  "order": 3,
+  "scenario": "C",
+  "failure": "carrier",
+  "dwell_s": 5.04729215769934,
+  "slot_id": "definitiva-07-C-carrier",
+  "lab": "obe2f854818ddb43",
+  "start": "2026-12-13T04:03:26.068573+00:00",
+  "files_sha256": {
+    "daemons": "57e2a7e2f5bee0b91f02653f9a4d80fb964c11eeed96fcd8226944bc680e5b92",
+    "diamante.clab.yml": "a0b8b250ce3bf1941b70ca757202509ea312c3a9febd0b627114906c17a76ee6",
+    "escenarios.json": "a430b73fabfe22ec61b2af032f6b444043d8c266ec63f62114bf63766679d251",
+    "hosts.json": "14b7517a5002cdce3f0082ad211d98b8fc7a99796cc3b196e730a6755274ab76",
+    "r1.conf": "b2dfc9621ca70acee855c88e586ffe9bc148f477034c9bf3bf4b4ddd0543f9f2",
+    "r2.conf": "d457f23e58835fe3c1cc82002b447889f974b47b52ce7ea8837f89057cef2e1a",
+    "r3.conf": "b00cc6c42371e027380941fc2f7be3d70210ac127d18f7ae3b5b5d5eff268053",
+    "r4.conf": "620a52d4d2a106956336f7176de29356050b0096a11ea3d87c221c4bb2e75f3f",
+    "vtysh.conf": "dc8aa539965a4cebabbe1a75a53b48ae8471bafe77ce59af22d5352d28da4df6"
+  },
+  "script_sha256": "846fc0d3b933e301fad085b3893671141ab74c43d9cc76e93cda6d241a27f7df",
+  "sensor_sha256": "2e0b8d371172bf4b79a7d1bf6f84abda1145991e4c17d0ea1b56c9b24048b8a7",
+  "icmp_id": 17304,
+  "probe_period_s": 0.025,
+  "timeout_failure_s": 46.0
+}

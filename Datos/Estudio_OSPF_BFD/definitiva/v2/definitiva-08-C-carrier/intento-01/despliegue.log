@@ -1,0 +1,45 @@
+[1m╭[0m[1m──────────────────────────[0m[1m┬[0m[1m──────────────────────────────────────────────────────────────────────────────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m────────────────[0m[1m╮[0m
+[1m│[0m[1m           Name           [0m[1m│[0m[1m                                              Kind/Image                                              [0m[1m│[0m[1m  State  [0m[1m│[0m[1m IPv4/6 Address [0m[1m│[0m
+[1m├[0m[1m──────────────────────────[0m[1m┼[0m[1m──────────────────────────────────────────────────────────────────────────────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m────────────────[0m[1m┤[0m
+│ clab-obf33e5ed542a841-ha │ linux                                                                                                │ running │ N/A            │
+│                          │ ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391                 │         │ N/A            │
+├──────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────┼────────────────┤
+│ clab-obf33e5ed542a841-hb │ linux                                                                                                │ running │ N/A            │
+│                          │ ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391                 │         │ N/A            │
+├──────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────┼────────────────┤
+│ clab-obf33e5ed542a841-r1 │ linux                                                                                                │ running │ N/A            │
+│                          │ quay.io/frrouting/frr:10.7.1@sha256:e995beaa50fdc9edb35eadcfefa29b7f062cc06f2b812613789b68fa541554d2 │         │ N/A            │
+├──────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────┼────────────────┤
+│ clab-obf33e5ed542a841-r2 │ linux                                                                                                │ running │ N/A            │
+│                          │ quay.io/frrouting/frr:10.7.1@sha256:e995beaa50fdc9edb35eadcfefa29b7f062cc06f2b812613789b68fa541554d2 │         │ N/A            │
+├──────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────┼────────────────┤
+│ clab-obf33e5ed542a841-r3 │ linux                                                                                                │ running │ N/A            │
+│                          │ quay.io/frrouting/frr:10.7.1@sha256:e995beaa50fdc9edb35eadcfefa29b7f062cc06f2b812613789b68fa541554d2 │         │ N/A            │
+├──────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────┼────────────────┤
+│ clab-obf33e5ed542a841-r4 │ linux                                                                                                │ running │ N/A            │
+│                          │ quay.io/frrouting/frr:10.7.1@sha256:e995beaa50fdc9edb35eadcfefa29b7f062cc06f2b812613789b68fa541554d2 │         │ N/A            │
+╰──────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────┴────────────────╯
+04:08:34 INFO Containerlab started version=0.83.0
+04:08:34 INFO Parsing & checking topology file=diamante.clab.yml
+04:08:34 INFO Creating docker network name=obf33e5ed542a841-mgmt IPv4 subnet=172.20.20.0/24 IPv6 subnet=3fff:172:20:20::/64 MTU=0
+04:08:34 INFO Creating lab directory path=/tmp/obf33e5ed542a841-_o6s7541/clab-obf33e5ed542a841
+04:08:34 INFO Creating container name=ha
+04:08:34 INFO Creating container name=hb
+04:08:34 INFO Creating container name=r2
+04:08:34 INFO Creating container name=r1
+04:08:34 INFO Creating container name=r3
+04:08:34 INFO Creating container name=r4
+04:08:35 INFO failed to disable TX checksum offload for eth0 interface for hb container
+04:08:36 INFO failed to disable TX checksum offload for eth0 interface for r3 container
+04:08:36 INFO Created link: r1:eth1 ▪┄┄▪ r2:eth1
+04:08:36 INFO Created link: r3:eth2 ▪┄┄▪ r4:eth2
+04:08:36 INFO Created link: r2:eth2 ▪┄┄▪ r4:eth1
+04:08:36 INFO Created link: ha:eth1 ▪┄┄▪ r1:eth3
+04:08:36 INFO failed to disable TX checksum offload for eth0 interface for ha container
+04:08:36 INFO failed to disable TX checksum offload for eth0 interface for r2 container
+04:08:36 INFO Created link: r1:eth2 ▪┄┄▪ r3:eth1
+04:08:36 INFO Created link: r4:eth3 ▪┄┄▪ hb:eth1
+04:08:36 INFO failed to disable TX checksum offload for eth0 interface for r1 container
+04:08:36 INFO failed to disable TX checksum offload for eth0 interface for r4 container
+04:08:36 INFO Adding host entries path=/etc/hosts
+04:08:36 INFO Adding SSH config for nodes path=/etc/ssh/ssh_config.d/clab-obf33e5ed542a841.conf
